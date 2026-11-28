@@ -10,7 +10,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = os.getenv("SECRET_KEY")
 DEBUG = os.getenv("DEBUG", "False").lower() == "true"
-ALLOWED_HOSTS = ['*']  # Разрешаем любые хосты для теста
+ALLOWED_HOSTS = ["*"]  # Разрешаем любые хосты для теста
 
 INSTALLED_APPS = [
     "django.contrib.admin",
