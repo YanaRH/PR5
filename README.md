@@ -12,5 +12,5 @@
 - `PATCH /api/users/me/` принимает и сохраняет `telegram_chat_id`.
 Локальный запуск: cp .env.example .env → docker compose up --build -d.
 
-CI/CD: какие секреты добавлены в GitHub и как работает пайплайн (тесты → сборка → деплой по SSH).
+CI/CD: какие секреты добавлены в GitHub и как работает пайплайн (тесты → сборка → деплой по SSH)
 
