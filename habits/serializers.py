@@ -7,12 +7,21 @@ class HabitSerializer(serializers.ModelSerializer):
     class Meta:
         model = Habit
         fields = (
-            'id', 'user', 'place', 'time', 'action',
-            'is_pleasant', 'related_habit', 'periodicity',
-            'reward', 'time_to_complete', 'is_public',
-            'created_at', 'updated_at',
+            "id",
+            "user",
+            "place",
+            "time",
+            "action",
+            "is_pleasant",
+            "related_habit",
+            "periodicity",
+            "reward",
+            "time_to_complete",
+            "is_public",
+            "created_at",
+            "updated_at",
         )
-        read_only_fields = ('id', 'user', 'created_at', 'updated_at')
+        read_only_fields = ("id", "user", "created_at", "updated_at")
 
     def validate(self, attrs):
         # Дополнительная проверка на уровне сериализатора

@@ -6,13 +6,15 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('habits', '0001_initial'),
+        ("habits", "0001_initial"),
     ]
 
     operations = [
         migrations.AddField(
-            model_name='habit',
-            name='last_reminder_sent',
-            field=models.DateField(blank=True, null=True, verbose_name='Дата последнего напоминания'),
+            model_name="habit",
+            name="last_reminder_sent",
+            field=models.DateField(
+                blank=True, null=True, verbose_name="Дата последнего напоминания"
+            ),
         ),
     ]
