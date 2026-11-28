@@ -90,7 +90,13 @@ TIME_ZONE = "Europe/Moscow"
 USE_I18N = True
 USE_TZ = True
 
+# --- Static & Media files ---
 STATIC_URL = "static/"
+STATIC_ROOT = BASE_DIR / "static"  # <--- ДОБАВЛЕНО: куда collectstatic будет собирать файлы
+
+MEDIA_URL = "media/"
+MEDIA_ROOT = BASE_DIR / "media"    # <--- ДОБАВЛЕНО: куда будут сохраняться загруженные файлы
+
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # --- DRF ---
