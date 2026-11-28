@@ -82,8 +82,6 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     needs: [lint, test, build] # Деплой только если всё зеленое
-    # ВАЖНО: Условие для деплоя. Если вы пушите в master, оставьте master.
-    # Если перейдете на develop, поменяйте на develop.
     if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     steps:
       - name: Deploy over SSH
@@ -91,7 +89,7 @@ jobs:
         with:
           host: ${{ secrets.SSH_HOST }}
           username: ${{ secrets.SSH_USER }}
-          key: ${{ secrets.SSH_PRIVATE_KEY }} # Используем ваше имя секрета со скриншота
+          password: ${{ secrets.SSH_PASSWORD }}
           script: |
             set -e
             cd ${{ secrets.PROJECT_PATH }}
